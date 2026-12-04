@@ -210,7 +210,7 @@ class MainWindow(QMainWindow):
 
         self.tabs.addTab(self.scanner_tab, "1. Escáner Modular de Imágenes")
         self.tabs.addTab(self.simulator_tab, "2. Simulador de Rutas y Agentes")
-        self.tabs.addTab(self.comparison_tab, "3. Comparativa de Algoritmos (A*, BFS, DFS...)")
+        self.tabs.addTab(self.comparison_tab, "3. Comparativa de Algoritmos")
 
         # Iniciar en blanco tanto en el Escáner como en el Simulador
         self.scanner_tab.clear_scanner()

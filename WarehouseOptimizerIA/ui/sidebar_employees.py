@@ -102,7 +102,7 @@ class SidebarEmployeesWidget(QWidget):
         layout.setContentsMargins(4, 2, 4, 2)
         layout.setSpacing(8)
 
-        self.btn_open_manager = QPushButton("👥 Gestor Modular de Empleados y Orígenes...")
+        self.btn_open_manager = QPushButton("👥 Gestor Avanzado de Empleados")
         self.btn_open_manager.setObjectName("AccentButton")
         self.btn_open_manager.setMinimumHeight(34)
         self.btn_open_manager.setToolTip(
