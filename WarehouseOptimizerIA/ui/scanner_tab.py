@@ -126,7 +126,7 @@ class ScannerTabWidget(QWidget):
 
         demo_row = QHBoxLayout()
         self.combo_demo = QComboBox()
-        self.combo_demo.addItem("(En blanco — elegir ejemplo...)", None)
+        self.combo_demo.addItem("(Predeterminado)", None)
         for preset_id, preset_label in ImageScanner.PRESET_OPTIONS.items():
             self.combo_demo.addItem(preset_label, preset_id)
         self.combo_demo.currentIndexChanged.connect(self._on_demo_selection_changed)
