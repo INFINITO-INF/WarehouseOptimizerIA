@@ -41,7 +41,16 @@
     <Compile Include="services\pathfinder.py">
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="services\scenario_io.py">
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="services\simulation_engine.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ui\comparison_tab.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ui\employee_manager_dialog.py">
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="ui\main_window.py">
