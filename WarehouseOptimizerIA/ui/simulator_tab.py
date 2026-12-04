@@ -276,7 +276,7 @@ class InteractiveGridCanvas(QGraphicsView):
         if self.grid is None:
             msg = QGraphicsSimpleTextItem(
                 "Simulador en blanco\n\n"
-                "Sube una imagen o elige un ejemplo en el Escáner\n"
+                "Sube una imagen o elige un ejemplo\n"
                 "y pulsa 'Transferir Cuadrícula al Simulador ->'"
             )
             msg.setBrush(QBrush(QColor("#64748B")))
@@ -747,7 +747,7 @@ class SimulatorTabWidget(QWidget):
             QMessageBox.information(
                 self,
                 "Sin cuadrícula cargada",
-                "Primero transfiere una imagen o ejemplo desde el Escáner (o carga un JSON).",
+                "Primero transfiere una imagen o ejemplo.",
             )
             return
 

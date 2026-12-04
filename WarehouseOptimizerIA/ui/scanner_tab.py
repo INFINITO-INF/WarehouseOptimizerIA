@@ -656,7 +656,7 @@ class ScannerTabWidget(QWidget):
             QMessageBox.information(
                 self,
                 "Sin imagen cargada",
-                "Primero sube una imagen o selecciona uno de los 3 ejemplos predeterminados.",
+                "Primero sube o selecciona una imagen.",
             )
             return
         self.on_grid_ready(self.scanned_grid.clone())

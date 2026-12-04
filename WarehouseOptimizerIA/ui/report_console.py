@@ -24,7 +24,7 @@ class ReportConsoleWidget(QWidget):
         layout.setSpacing(6)
 
         header_layout = QHBoxLayout()
-        title = QLabel("REGISTRO Y REPORTE TÉCNICO DE SIMULACIÓN")
+        title = QLabel("REGISTRO")
         title.setStyleSheet("font-weight: bold; color: #94A3B8; font-size: 11px; letter-spacing: 0.5px;")
 
         self.btn_export = QPushButton("Exportar .TXT")
