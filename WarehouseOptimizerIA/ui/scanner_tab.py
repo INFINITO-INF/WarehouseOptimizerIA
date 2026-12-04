@@ -119,7 +119,7 @@ class ScannerTabWidget(QWidget):
         s_layout = QVBoxLayout(grp_source)
         s_layout.setSpacing(8)
 
-        self.btn_browse = QPushButton("Subir Imagen (PNG, JPG, BMP, WEBP)...")
+        self.btn_browse = QPushButton("Subir Imagen")
         self.btn_browse.setObjectName("PrimaryButton")
         self.btn_browse.clicked.connect(self.browse_image)
         s_layout.addWidget(self.btn_browse)

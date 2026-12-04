@@ -32,7 +32,7 @@ ALGO_GREEDY = "greedy"
 
 ALGORITHM_METADATA = {
     ALGO_ASTAR: {
-        "name": "A* (IA Heurística Óptima)",
+        "name": "A* (IA Heurística)",
         "short_name": "A*",
         "description": "Combina costo real g(n) y heurística h(n). Garantiza ruta óptima explorando pocos nodos.",
         "optimal": True,
